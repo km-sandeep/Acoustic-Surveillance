@@ -1,0 +1,139 @@
+import sounddevice as sd
+import numpy as np
+from scipy.fft import rfft, rfftfreq
+from datetime import datetime
+
+# ==========================
+# CONFIGURATION
+# ==========================
+
+FS = 48000
+CHUNK = 4096
+
+# Set your Chat150 device index
+DEVICE = None
+
+# Detection threshold
+MIN_DB = 60
+
+# Calibration
+REF_DB = 72      # Measure at 1 meter
+REF_DIST = 1.0   # meters
+
+# dB smoothing
+db_history = []
+
+# ==========================
+# FUNCTIONS
+# ==========================
+
+def estimate_db(signal):
+    rms = np.sqrt(np.mean(signal**2))
+    db = 20 * np.log10(rms + 1e-10) + 100
+    return db
+
+def smooth_db(db):
+    db_history.append(db)
+
+    if len(db_history) > 5:
+        db_history.pop(0)
+
+    return np.mean(db_history)
+
+def estimate_distance(db):
+    distance = REF_DIST * (10 ** ((REF_DB - db) / 20))
+    return max(distance, 0.1)
+
+def classify_sound(freq):
+
+    if 80 <= freq <= 500:
+        return "VOICE / SPEECH"
+
+    elif 500 < freq <= 2000:
+        return "HUMAN ACTIVITY"
+
+    elif 2000 < freq <= 8000:
+        return "CLAP / SHARP SOUND"
+
+    else:
+        return "UNKNOWN"
+
+def confidence_level(db):
+
+    if db > 80:
+        return "HIGH"
+
+    elif db > 70:
+        return "MEDIUM"
+
+    return "LOW"
+
+# ==========================
+# MAIN LOOP
+# ==========================
+
+print("====================================")
+print("Acoustic Monitoring Started")
+print("Press CTRL+C to stop")
+print("====================================")
+
+while True:
+
+    audio = sd.rec(
+        CHUNK,
+        samplerate=FS,
+        channels=1,
+        device=DEVICE,
+        dtype='float32'
+    )
+
+    sd.wait()
+
+    signal = audio.flatten()
+
+    db = estimate_db(signal)
+    db = smooth_db(db)
+
+    # Ignore silence
+    if db < MIN_DB:
+        continue
+
+    # Windowing
+    signal = signal * np.hanning(len(signal))
+
+    # FFT
+    yf = np.abs(rfft(signal))
+    xf = rfftfreq(len(signal), 1 / FS)
+
+    # Remove DC
+    yf[0] = 0
+
+    # Ignore below 80 Hz
+    valid = xf >= 80
+
+    peak_idx = np.argmax(yf[valid])
+
+    peak_freq = xf[valid][peak_idx]
+
+    distance = estimate_distance(db)
+
+    event_type = classify_sound(peak_freq)
+
+    confidence = confidence_level(db)
+
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+    msg = (
+        f"[{timestamp}] "
+        f"{event_type} | "
+        f"dB={db:.1f} | "
+        f"Freq={peak_freq:.0f}Hz | "
+        f"Dist={distance:.2f}m | "
+        f"Confidence={confidence}"
+    )
+
+    print(msg)
+
+    with open("events.log", "a") as f:
+        f.write(msg + "\n")
+

@@ -1,0 +1,458 @@
+[2026-06-20 12:49:09] VOICE / SPEECH | dB=61.2 | Freq=492Hz | Dist=3.47m | Confidence=LOW
+[2026-06-20 12:49:09] VOICE / SPEECH | dB=66.2 | Freq=457Hz | Dist=1.95m | Confidence=LOW
+[2026-06-20 12:49:09] VOICE / SPEECH | dB=68.9 | Freq=152Hz | Dist=1.44m | Confidence=LOW
+[2026-06-20 12:49:09] VOICE / SPEECH | dB=67.8 | Freq=152Hz | Dist=1.61m | Confidence=LOW
+[2026-06-20 12:49:09] VOICE / SPEECH | dB=64.7 | Freq=152Hz | Dist=2.32m | Confidence=LOW
+[2026-06-20 12:49:15] VOICE / SPEECH | dB=61.0 | Freq=129Hz | Dist=3.55m | Confidence=LOW
+[2026-06-20 12:49:15] VOICE / SPEECH | dB=64.5 | Freq=305Hz | Dist=2.37m | Confidence=LOW
+[2026-06-20 12:49:15] VOICE / SPEECH | dB=66.6 | Freq=141Hz | Dist=1.87m | Confidence=LOW
+[2026-06-20 12:49:15] VOICE / SPEECH | dB=62.0 | Freq=164Hz | Dist=3.17m | Confidence=LOW
+[2026-06-20 12:49:21] VOICE / SPEECH | dB=60.1 | Freq=434Hz | Dist=3.94m | Confidence=LOW
+[2026-06-20 12:49:22] VOICE / SPEECH | dB=67.8 | Freq=340Hz | Dist=1.62m | Confidence=LOW
+[2026-06-20 12:49:22] VOICE / SPEECH | dB=75.7 | Freq=387Hz | Dist=0.66m | Confidence=MEDIUM
+[2026-06-20 12:49:22] VOICE / SPEECH | dB=75.2 | Freq=281Hz | Dist=0.69m | Confidence=MEDIUM
+[2026-06-20 12:49:22] VOICE / SPEECH | dB=72.8 | Freq=129Hz | Dist=0.92m | Confidence=MEDIUM
+[2026-06-20 12:49:22] VOICE / SPEECH | dB=71.7 | Freq=293Hz | Dist=1.04m | Confidence=MEDIUM
+[2026-06-20 12:49:22] VOICE / SPEECH | dB=67.9 | Freq=305Hz | Dist=1.61m | Confidence=LOW
+[2026-06-20 12:49:23] VOICE / SPEECH | dB=63.8 | Freq=176Hz | Dist=2.58m | Confidence=LOW
+[2026-06-20 12:49:24] VOICE / SPEECH | dB=60.1 | Freq=188Hz | Dist=3.92m | Confidence=LOW
+[2026-06-20 12:49:24] VOICE / SPEECH | dB=60.3 | Freq=129Hz | Dist=3.86m | Confidence=LOW
+[2026-06-20 12:49:24] VOICE / SPEECH | dB=61.7 | Freq=141Hz | Dist=3.28m | Confidence=LOW
+[2026-06-20 12:49:26] VOICE / SPEECH | dB=63.8 | Freq=469Hz | Dist=2.58m | Confidence=LOW
+[2026-06-20 12:49:27] HUMAN ACTIVITY | dB=67.7 | Freq=598Hz | Dist=1.65m | Confidence=LOW
+[2026-06-20 12:49:27] VOICE / SPEECH | dB=68.3 | Freq=117Hz | Dist=1.53m | Confidence=LOW
+[2026-06-20 12:49:27] VOICE / SPEECH | dB=63.0 | Freq=129Hz | Dist=2.80m | Confidence=LOW
+[2026-06-20 12:49:31] HUMAN ACTIVITY | dB=61.5 | Freq=645Hz | Dist=3.36m | Confidence=LOW
+[2026-06-20 12:49:31] HUMAN ACTIVITY | dB=66.5 | Freq=539Hz | Dist=1.88m | Confidence=LOW
+[2026-06-20 12:49:31] HUMAN ACTIVITY | dB=70.4 | Freq=574Hz | Dist=1.21m | Confidence=MEDIUM
+[2026-06-20 12:49:31] VOICE / SPEECH | dB=67.7 | Freq=129Hz | Dist=1.63m | Confidence=LOW
+[2026-06-20 12:49:31] VOICE / SPEECH | dB=62.8 | Freq=129Hz | Dist=2.87m | Confidence=LOW
+[2026-06-20 12:49:33] VOICE / SPEECH | dB=60.8 | Freq=492Hz | Dist=3.62m | Confidence=LOW
+[2026-06-20 12:49:33] VOICE / SPEECH | dB=62.6 | Freq=152Hz | Dist=2.95m | Confidence=LOW
+[2026-06-20 12:49:35] HUMAN ACTIVITY | dB=61.5 | Freq=516Hz | Dist=3.36m | Confidence=LOW
+[2026-06-20 12:49:35] VOICE / SPEECH | dB=65.4 | Freq=223Hz | Dist=2.15m | Confidence=LOW
+[2026-06-20 12:49:36] VOICE / SPEECH | dB=70.6 | Freq=363Hz | Dist=1.17m | Confidence=MEDIUM
+[2026-06-20 12:49:36] VOICE / SPEECH | dB=71.6 | Freq=234Hz | Dist=1.05m | Confidence=MEDIUM
+[2026-06-20 12:49:36] VOICE / SPEECH | dB=66.3 | Freq=141Hz | Dist=1.92m | Confidence=LOW
+[2026-06-20 12:49:36] VOICE / SPEECH | dB=61.7 | Freq=129Hz | Dist=3.26m | Confidence=LOW
+[2026-06-20 12:49:38] VOICE / SPEECH | dB=62.1 | Freq=398Hz | Dist=3.11m | Confidence=LOW
+[2026-06-20 12:49:38] VOICE / SPEECH | dB=68.5 | Freq=422Hz | Dist=1.50m | Confidence=LOW
+[2026-06-20 12:49:38] VOICE / SPEECH | dB=74.3 | Freq=375Hz | Dist=0.77m | Confidence=MEDIUM
+[2026-06-20 12:49:38] VOICE / SPEECH | dB=70.7 | Freq=129Hz | Dist=1.16m | Confidence=MEDIUM
+[2026-06-20 12:49:38] VOICE / SPEECH | dB=66.5 | Freq=129Hz | Dist=1.89m | Confidence=LOW
+[2026-06-20 12:49:38] VOICE / SPEECH | dB=63.2 | Freq=129Hz | Dist=2.76m | Confidence=LOW
+[2026-06-20 12:49:41] VOICE / SPEECH | dB=62.0 | Freq=469Hz | Dist=3.15m | Confidence=LOW
+[2026-06-20 12:49:42] HUMAN ACTIVITY | dB=68.9 | Freq=527Hz | Dist=1.43m | Confidence=LOW
+[2026-06-20 12:49:42] VOICE / SPEECH | dB=75.6 | Freq=211Hz | Dist=0.66m | Confidence=MEDIUM
+[2026-06-20 12:49:42] VOICE / SPEECH | dB=79.9 | Freq=352Hz | Dist=0.40m | Confidence=MEDIUM
+[2026-06-20 12:49:42] VOICE / SPEECH | dB=80.3 | Freq=469Hz | Dist=0.39m | Confidence=HIGH
+[2026-06-20 12:49:42] HUMAN ACTIVITY | dB=78.5 | Freq=516Hz | Dist=0.47m | Confidence=MEDIUM
+[2026-06-20 12:49:42] HUMAN ACTIVITY | dB=75.7 | Freq=516Hz | Dist=0.65m | Confidence=MEDIUM
+[2026-06-20 12:49:42] VOICE / SPEECH | dB=75.3 | Freq=410Hz | Dist=0.69m | Confidence=MEDIUM
+[2026-06-20 12:49:43] VOICE / SPEECH | dB=75.1 | Freq=293Hz | Dist=0.70m | Confidence=MEDIUM
+[2026-06-20 12:49:43] VOICE / SPEECH | dB=74.9 | Freq=188Hz | Dist=0.72m | Confidence=MEDIUM
+[2026-06-20 12:49:43] VOICE / SPEECH | dB=72.0 | Freq=188Hz | Dist=1.00m | Confidence=MEDIUM
+[2026-06-20 12:49:43] VOICE / SPEECH | dB=69.4 | Freq=164Hz | Dist=1.35m | Confidence=LOW
+[2026-06-20 12:49:43] VOICE / SPEECH | dB=64.9 | Freq=129Hz | Dist=2.27m | Confidence=LOW
+[2026-06-20 12:49:43] VOICE / SPEECH | dB=60.4 | Freq=129Hz | Dist=3.79m | Confidence=LOW
+[2026-06-20 12:49:47] VOICE / SPEECH | dB=62.6 | Freq=223Hz | Dist=2.96m | Confidence=LOW
+[2026-06-20 12:49:47] HUMAN ACTIVITY | dB=68.4 | Freq=527Hz | Dist=1.51m | Confidence=LOW
+[2026-06-20 12:49:47] HUMAN ACTIVITY | dB=74.5 | Freq=516Hz | Dist=0.75m | Confidence=MEDIUM
+[2026-06-20 12:49:47] HUMAN ACTIVITY | dB=76.6 | Freq=598Hz | Dist=0.59m | Confidence=MEDIUM
+[2026-06-20 12:49:47] VOICE / SPEECH | dB=75.7 | Freq=199Hz | Dist=0.65m | Confidence=MEDIUM
+[2026-06-20 12:49:47] VOICE / SPEECH | dB=74.1 | Freq=434Hz | Dist=0.78m | Confidence=MEDIUM
+[2026-06-20 12:49:48] HUMAN ACTIVITY | dB=74.1 | Freq=516Hz | Dist=0.79m | Confidence=MEDIUM
+[2026-06-20 12:49:48] HUMAN ACTIVITY | dB=72.9 | Freq=645Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:49:48] VOICE / SPEECH | dB=73.0 | Freq=480Hz | Dist=0.89m | Confidence=MEDIUM
+[2026-06-20 12:49:48] VOICE / SPEECH | dB=73.3 | Freq=188Hz | Dist=0.86m | Confidence=MEDIUM
+[2026-06-20 12:49:48] VOICE / SPEECH | dB=74.5 | Freq=410Hz | Dist=0.75m | Confidence=MEDIUM
+[2026-06-20 12:49:48] VOICE / SPEECH | dB=74.8 | Freq=492Hz | Dist=0.72m | Confidence=MEDIUM
+[2026-06-20 12:49:49] HUMAN ACTIVITY | dB=75.1 | Freq=539Hz | Dist=0.70m | Confidence=MEDIUM
+[2026-06-20 12:49:49] VOICE / SPEECH | dB=74.1 | Freq=316Hz | Dist=0.78m | Confidence=MEDIUM
+[2026-06-20 12:49:49] VOICE / SPEECH | dB=74.4 | Freq=387Hz | Dist=0.76m | Confidence=MEDIUM
+[2026-06-20 12:49:49] VOICE / SPEECH | dB=73.9 | Freq=387Hz | Dist=0.80m | Confidence=MEDIUM
+[2026-06-20 12:49:49] VOICE / SPEECH | dB=72.3 | Freq=188Hz | Dist=0.97m | Confidence=MEDIUM
+[2026-06-20 12:49:49] VOICE / SPEECH | dB=72.2 | Freq=445Hz | Dist=0.97m | Confidence=MEDIUM
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=70.7 | Freq=129Hz | Dist=1.16m | Confidence=MEDIUM
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=70.5 | Freq=328Hz | Dist=1.19m | Confidence=MEDIUM
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=70.8 | Freq=176Hz | Dist=1.15m | Confidence=MEDIUM
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=72.1 | Freq=410Hz | Dist=0.99m | Confidence=MEDIUM
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=70.8 | Freq=375Hz | Dist=1.15m | Confidence=MEDIUM
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=68.1 | Freq=129Hz | Dist=1.57m | Confidence=LOW
+[2026-06-20 12:49:50] VOICE / SPEECH | dB=63.4 | Freq=129Hz | Dist=2.69m | Confidence=LOW
+[2026-06-20 12:49:51] HUMAN ACTIVITY | dB=60.3 | Freq=516Hz | Dist=3.86m | Confidence=LOW
+[2026-06-20 12:49:52] HUMAN ACTIVITY | dB=68.5 | Freq=527Hz | Dist=1.49m | Confidence=LOW
+[2026-06-20 12:49:52] VOICE / SPEECH | dB=73.5 | Freq=199Hz | Dist=0.84m | Confidence=MEDIUM
+[2026-06-20 12:49:52] VOICE / SPEECH | dB=77.4 | Freq=188Hz | Dist=0.53m | Confidence=MEDIUM
+[2026-06-20 12:49:52] HUMAN ACTIVITY | dB=78.2 | Freq=551Hz | Dist=0.49m | Confidence=MEDIUM
+[2026-06-20 12:49:52] VOICE / SPEECH | dB=76.2 | Freq=469Hz | Dist=0.61m | Confidence=MEDIUM
+[2026-06-20 12:49:52] VOICE / SPEECH | dB=70.5 | Freq=434Hz | Dist=1.19m | Confidence=MEDIUM
+[2026-06-20 12:49:53] VOICE / SPEECH | dB=66.9 | Freq=129Hz | Dist=1.79m | Confidence=LOW
+[2026-06-20 12:49:53] VOICE / SPEECH | dB=62.2 | Freq=211Hz | Dist=3.09m | Confidence=LOW
+[2026-06-20 12:49:54] VOICE / SPEECH | dB=62.1 | Freq=176Hz | Dist=3.14m | Confidence=LOW
+[2026-06-20 12:49:54] VOICE / SPEECH | dB=66.7 | Freq=188Hz | Dist=1.85m | Confidence=LOW
+[2026-06-20 12:49:54] VOICE / SPEECH | dB=65.7 | Freq=129Hz | Dist=2.07m | Confidence=LOW
+[2026-06-20 12:49:55] VOICE / SPEECH | dB=61.8 | Freq=129Hz | Dist=3.25m | Confidence=LOW
+[2026-06-20 12:49:57] VOICE / SPEECH | dB=60.6 | Freq=129Hz | Dist=3.70m | Confidence=LOW
+[2026-06-20 12:49:57] CLAP / SHARP SOUND | dB=61.3 | Freq=3938Hz | Dist=3.41m | Confidence=LOW
+[2026-06-20 12:49:58] VOICE / SPEECH | dB=65.9 | Freq=434Hz | Dist=2.02m | Confidence=LOW
+[2026-06-20 12:49:58] VOICE / SPEECH | dB=71.2 | Freq=422Hz | Dist=1.10m | Confidence=MEDIUM
+[2026-06-20 12:49:58] VOICE / SPEECH | dB=72.8 | Freq=387Hz | Dist=0.91m | Confidence=MEDIUM
+[2026-06-20 12:49:59] HUMAN ACTIVITY | dB=74.5 | Freq=539Hz | Dist=0.75m | Confidence=MEDIUM
+[2026-06-20 12:49:59] VOICE / SPEECH | dB=72.9 | Freq=176Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:49:59] CLAP / SHARP SOUND | dB=70.6 | Freq=3480Hz | Dist=1.18m | Confidence=MEDIUM
+[2026-06-20 12:49:59] VOICE / SPEECH | dB=70.1 | Freq=176Hz | Dist=1.25m | Confidence=MEDIUM
+[2026-06-20 12:49:59] CLAP / SHARP SOUND | dB=68.4 | Freq=3305Hz | Dist=1.52m | Confidence=LOW
+[2026-06-20 12:49:59] CLAP / SHARP SOUND | dB=67.7 | Freq=3012Hz | Dist=1.63m | Confidence=LOW
+[2026-06-20 12:50:00] VOICE / SPEECH | dB=70.1 | Freq=480Hz | Dist=1.25m | Confidence=MEDIUM
+[2026-06-20 12:50:00] HUMAN ACTIVITY | dB=73.5 | Freq=504Hz | Dist=0.85m | Confidence=MEDIUM
+[2026-06-20 12:50:00] HUMAN ACTIVITY | dB=74.7 | Freq=574Hz | Dist=0.74m | Confidence=MEDIUM
+[2026-06-20 12:50:00] VOICE / SPEECH | dB=74.5 | Freq=188Hz | Dist=0.75m | Confidence=MEDIUM
+[2026-06-20 12:50:00] VOICE / SPEECH | dB=75.3 | Freq=480Hz | Dist=0.69m | Confidence=MEDIUM
+[2026-06-20 12:50:00] VOICE / SPEECH | dB=74.1 | Freq=492Hz | Dist=0.79m | Confidence=MEDIUM
+[2026-06-20 12:50:01] VOICE / SPEECH | dB=72.4 | Freq=328Hz | Dist=0.96m | Confidence=MEDIUM
+[2026-06-20 12:50:01] HUMAN ACTIVITY | dB=72.9 | Freq=609Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:50:01] VOICE / SPEECH | dB=76.1 | Freq=164Hz | Dist=0.62m | Confidence=MEDIUM
+[2026-06-20 12:50:01] HUMAN ACTIVITY | dB=77.1 | Freq=586Hz | Dist=0.55m | Confidence=MEDIUM
+[2026-06-20 12:50:01] HUMAN ACTIVITY | dB=77.3 | Freq=609Hz | Dist=0.55m | Confidence=MEDIUM
+[2026-06-20 12:50:01] HUMAN ACTIVITY | dB=77.8 | Freq=551Hz | Dist=0.51m | Confidence=MEDIUM
+[2026-06-20 12:50:02] VOICE / SPEECH | dB=76.6 | Freq=387Hz | Dist=0.59m | Confidence=MEDIUM
+[2026-06-20 12:50:02] HUMAN ACTIVITY | dB=75.5 | Freq=668Hz | Dist=0.66m | Confidence=MEDIUM
+[2026-06-20 12:50:02] HUMAN ACTIVITY | dB=74.0 | Freq=586Hz | Dist=0.79m | Confidence=MEDIUM
+[2026-06-20 12:50:02] HUMAN ACTIVITY | dB=73.4 | Freq=516Hz | Dist=0.85m | Confidence=MEDIUM
+[2026-06-20 12:50:02] VOICE / SPEECH | dB=71.6 | Freq=246Hz | Dist=1.05m | Confidence=MEDIUM
+[2026-06-20 12:50:02] VOICE / SPEECH | dB=70.3 | Freq=234Hz | Dist=1.21m | Confidence=MEDIUM
+[2026-06-20 12:50:02] HUMAN ACTIVITY | dB=70.3 | Freq=1898Hz | Dist=1.21m | Confidence=MEDIUM
+[2026-06-20 12:50:03] VOICE / SPEECH | dB=70.9 | Freq=422Hz | Dist=1.14m | Confidence=MEDIUM
+[2026-06-20 12:50:03] VOICE / SPEECH | dB=71.5 | Freq=398Hz | Dist=1.06m | Confidence=MEDIUM
+[2026-06-20 12:50:03] VOICE / SPEECH | dB=72.8 | Freq=352Hz | Dist=0.92m | Confidence=MEDIUM
+[2026-06-20 12:50:03] VOICE / SPEECH | dB=73.9 | Freq=234Hz | Dist=0.80m | Confidence=MEDIUM
+[2026-06-20 12:50:03] HUMAN ACTIVITY | dB=73.2 | Freq=586Hz | Dist=0.87m | Confidence=MEDIUM
+[2026-06-20 12:50:03] HUMAN ACTIVITY | dB=71.5 | Freq=598Hz | Dist=1.06m | Confidence=MEDIUM
+[2026-06-20 12:50:04] VOICE / SPEECH | dB=66.4 | Freq=141Hz | Dist=1.91m | Confidence=LOW
+[2026-06-20 12:50:04] VOICE / SPEECH | dB=61.4 | Freq=117Hz | Dist=3.38m | Confidence=LOW
+[2026-06-20 12:50:08] CLAP / SHARP SOUND | dB=63.2 | Freq=3797Hz | Dist=2.76m | Confidence=LOW
+[2026-06-20 12:50:08] VOICE / SPEECH | dB=62.2 | Freq=117Hz | Dist=3.10m | Confidence=LOW
+[2026-06-20 12:50:12] VOICE / SPEECH | dB=62.1 | Freq=410Hz | Dist=3.12m | Confidence=LOW
+[2026-06-20 12:50:12] HUMAN ACTIVITY | dB=66.0 | Freq=691Hz | Dist=1.99m | Confidence=LOW
+[2026-06-20 12:50:12] VOICE / SPEECH | dB=63.7 | Freq=141Hz | Dist=2.60m | Confidence=LOW
+[2026-06-20 12:50:13] VOICE / SPEECH | dB=60.5 | Freq=129Hz | Dist=3.77m | Confidence=LOW
+[2026-06-20 12:50:15] VOICE / SPEECH | dB=63.9 | Freq=398Hz | Dist=2.54m | Confidence=LOW
+[2026-06-20 12:50:15] VOICE / SPEECH | dB=65.9 | Freq=410Hz | Dist=2.01m | Confidence=LOW
+[2026-06-20 12:50:15] HUMAN ACTIVITY | dB=65.8 | Freq=645Hz | Dist=2.04m | Confidence=LOW
+[2026-06-20 12:50:15] VOICE / SPEECH | dB=67.6 | Freq=352Hz | Dist=1.66m | Confidence=LOW
+[2026-06-20 12:50:15] VOICE / SPEECH | dB=69.0 | Freq=305Hz | Dist=1.41m | Confidence=LOW
+[2026-06-20 12:50:16] VOICE / SPEECH | dB=66.3 | Freq=199Hz | Dist=1.94m | Confidence=LOW
+[2026-06-20 12:50:16] VOICE / SPEECH | dB=62.6 | Freq=152Hz | Dist=2.95m | Confidence=LOW
+[2026-06-20 12:50:16] VOICE / SPEECH | dB=60.3 | Freq=129Hz | Dist=3.83m | Confidence=LOW
+[2026-06-20 12:50:16] CLAP / SHARP SOUND | dB=60.3 | Freq=3246Hz | Dist=3.84m | Confidence=LOW
+[2026-06-20 12:50:17] VOICE / SPEECH | dB=61.0 | Freq=363Hz | Dist=3.53m | Confidence=LOW
+[2026-06-20 12:50:17] VOICE / SPEECH | dB=61.5 | Freq=129Hz | Dist=3.35m | Confidence=LOW
+[2026-06-20 12:50:17] VOICE / SPEECH | dB=64.7 | Freq=422Hz | Dist=2.33m | Confidence=LOW
+[2026-06-20 12:50:17] VOICE / SPEECH | dB=68.1 | Freq=375Hz | Dist=1.56m | Confidence=LOW
+[2026-06-20 12:50:17] VOICE / SPEECH | dB=67.4 | Freq=152Hz | Dist=1.70m | Confidence=LOW
+[2026-06-20 12:50:18] VOICE / SPEECH | dB=67.1 | Freq=422Hz | Dist=1.76m | Confidence=LOW
+[2026-06-20 12:50:18] HUMAN ACTIVITY | dB=66.9 | Freq=621Hz | Dist=1.80m | Confidence=LOW
+[2026-06-20 12:50:18] VOICE / SPEECH | dB=64.6 | Freq=117Hz | Dist=2.35m | Confidence=LOW
+[2026-06-20 12:50:18] VOICE / SPEECH | dB=62.0 | Freq=129Hz | Dist=3.15m | Confidence=LOW
+[2026-06-20 12:50:18] VOICE / SPEECH | dB=60.9 | Freq=129Hz | Dist=3.58m | Confidence=LOW
+[2026-06-20 12:50:20] VOICE / SPEECH | dB=64.1 | Freq=316Hz | Dist=2.50m | Confidence=LOW
+[2026-06-20 12:50:20] VOICE / SPEECH | dB=69.8 | Freq=398Hz | Dist=1.28m | Confidence=LOW
+[2026-06-20 12:50:20] VOICE / SPEECH | dB=69.8 | Freq=387Hz | Dist=1.28m | Confidence=LOW
+[2026-06-20 12:50:20] VOICE / SPEECH | dB=71.8 | Freq=387Hz | Dist=1.03m | Confidence=MEDIUM
+[2026-06-20 12:50:20] VOICE / SPEECH | dB=73.2 | Freq=375Hz | Dist=0.87m | Confidence=MEDIUM
+[2026-06-20 12:50:21] VOICE / SPEECH | dB=72.4 | Freq=340Hz | Dist=0.95m | Confidence=MEDIUM
+[2026-06-20 12:50:21] VOICE / SPEECH | dB=71.3 | Freq=316Hz | Dist=1.09m | Confidence=MEDIUM
+[2026-06-20 12:50:21] VOICE / SPEECH | dB=69.8 | Freq=375Hz | Dist=1.29m | Confidence=LOW
+[2026-06-20 12:50:21] VOICE / SPEECH | dB=67.8 | Freq=340Hz | Dist=1.61m | Confidence=LOW
+[2026-06-20 12:50:21] VOICE / SPEECH | dB=63.0 | Freq=129Hz | Dist=2.82m | Confidence=LOW
+[2026-06-20 12:50:23] HUMAN ACTIVITY | dB=60.4 | Freq=586Hz | Dist=3.81m | Confidence=LOW
+[2026-06-20 12:50:23] HUMAN ACTIVITY | dB=60.6 | Freq=551Hz | Dist=3.71m | Confidence=LOW
+[2026-06-20 12:50:23] VOICE / SPEECH | dB=61.8 | Freq=352Hz | Dist=3.25m | Confidence=LOW
+[2026-06-20 12:50:23] VOICE / SPEECH | dB=63.6 | Freq=234Hz | Dist=2.62m | Confidence=LOW
+[2026-06-20 12:50:23] VOICE / SPEECH | dB=67.2 | Freq=387Hz | Dist=1.74m | Confidence=LOW
+[2026-06-20 12:50:23] VOICE / SPEECH | dB=63.0 | Freq=129Hz | Dist=2.83m | Confidence=LOW
+[2026-06-20 12:50:24] HUMAN ACTIVITY | dB=64.7 | Freq=621Hz | Dist=2.31m | Confidence=LOW
+[2026-06-20 12:50:24] VOICE / SPEECH | dB=65.2 | Freq=363Hz | Dist=2.18m | Confidence=LOW
+[2026-06-20 12:50:24] VOICE / SPEECH | dB=66.8 | Freq=293Hz | Dist=1.83m | Confidence=LOW
+[2026-06-20 12:50:24] VOICE / SPEECH | dB=68.2 | Freq=387Hz | Dist=1.55m | Confidence=LOW
+[2026-06-20 12:50:24] HUMAN ACTIVITY | dB=72.7 | Freq=504Hz | Dist=0.93m | Confidence=MEDIUM
+[2026-06-20 12:50:24] VOICE / SPEECH | dB=72.9 | Freq=352Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:50:25] VOICE / SPEECH | dB=71.5 | Freq=445Hz | Dist=1.05m | Confidence=MEDIUM
+[2026-06-20 12:50:25] HUMAN ACTIVITY | dB=73.2 | Freq=668Hz | Dist=0.87m | Confidence=MEDIUM
+[2026-06-20 12:50:25] HUMAN ACTIVITY | dB=73.8 | Freq=633Hz | Dist=0.82m | Confidence=MEDIUM
+[2026-06-20 12:50:25] VOICE / SPEECH | dB=73.3 | Freq=352Hz | Dist=0.86m | Confidence=MEDIUM
+[2026-06-20 12:50:25] VOICE / SPEECH | dB=73.3 | Freq=422Hz | Dist=0.86m | Confidence=MEDIUM
+[2026-06-20 12:50:25] VOICE / SPEECH | dB=75.7 | Freq=410Hz | Dist=0.65m | Confidence=MEDIUM
+[2026-06-20 12:50:26] VOICE / SPEECH | dB=72.5 | Freq=129Hz | Dist=0.94m | Confidence=MEDIUM
+[2026-06-20 12:50:26] VOICE / SPEECH | dB=70.5 | Freq=293Hz | Dist=1.19m | Confidence=MEDIUM
+[2026-06-20 12:50:26] VOICE / SPEECH | dB=68.7 | Freq=188Hz | Dist=1.46m | Confidence=LOW
+[2026-06-20 12:50:26] VOICE / SPEECH | dB=65.6 | Freq=129Hz | Dist=2.09m | Confidence=LOW
+[2026-06-20 12:50:26] VOICE / SPEECH | dB=60.6 | Freq=141Hz | Dist=3.73m | Confidence=LOW
+[2026-06-20 12:50:27] VOICE / SPEECH | dB=62.3 | Freq=445Hz | Dist=3.05m | Confidence=LOW
+[2026-06-20 12:50:27] VOICE / SPEECH | dB=68.0 | Freq=410Hz | Dist=1.58m | Confidence=LOW
+[2026-06-20 12:50:28] VOICE / SPEECH | dB=72.8 | Freq=258Hz | Dist=0.92m | Confidence=MEDIUM
+[2026-06-20 12:50:28] VOICE / SPEECH | dB=72.1 | Freq=270Hz | Dist=0.99m | Confidence=MEDIUM
+[2026-06-20 12:50:28] VOICE / SPEECH | dB=70.0 | Freq=246Hz | Dist=1.27m | Confidence=LOW
+[2026-06-20 12:50:28] HUMAN ACTIVITY | dB=70.4 | Freq=738Hz | Dist=1.20m | Confidence=MEDIUM
+[2026-06-20 12:50:28] VOICE / SPEECH | dB=66.4 | Freq=363Hz | Dist=1.91m | Confidence=LOW
+[2026-06-20 12:50:28] VOICE / SPEECH | dB=66.8 | Freq=258Hz | Dist=1.82m | Confidence=LOW
+[2026-06-20 12:50:29] HUMAN ACTIVITY | dB=69.2 | Freq=539Hz | Dist=1.38m | Confidence=LOW
+[2026-06-20 12:50:29] HUMAN ACTIVITY | dB=71.4 | Freq=551Hz | Dist=1.07m | Confidence=MEDIUM
+[2026-06-20 12:50:29] HUMAN ACTIVITY | dB=70.9 | Freq=645Hz | Dist=1.14m | Confidence=MEDIUM
+[2026-06-20 12:50:29] VOICE / SPEECH | dB=72.9 | Freq=434Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:50:29] HUMAN ACTIVITY | dB=73.3 | Freq=562Hz | Dist=0.86m | Confidence=MEDIUM
+[2026-06-20 12:50:29] VOICE / SPEECH | dB=71.4 | Freq=422Hz | Dist=1.08m | Confidence=MEDIUM
+[2026-06-20 12:50:30] VOICE / SPEECH | dB=69.4 | Freq=246Hz | Dist=1.35m | Confidence=LOW
+[2026-06-20 12:50:30] HUMAN ACTIVITY | dB=69.8 | Freq=621Hz | Dist=1.28m | Confidence=LOW
+[2026-06-20 12:50:30] VOICE / SPEECH | dB=72.0 | Freq=469Hz | Dist=1.00m | Confidence=MEDIUM
+[2026-06-20 12:50:30] VOICE / SPEECH | dB=72.3 | Freq=387Hz | Dist=0.97m | Confidence=MEDIUM
+[2026-06-20 12:50:30] VOICE / SPEECH | dB=69.8 | Freq=410Hz | Dist=1.29m | Confidence=LOW
+[2026-06-20 12:50:30] VOICE / SPEECH | dB=66.2 | Freq=164Hz | Dist=1.94m | Confidence=LOW
+[2026-06-20 12:50:30] VOICE / SPEECH | dB=61.4 | Freq=164Hz | Dist=3.37m | Confidence=LOW
+[2026-06-20 12:50:31] HUMAN ACTIVITY | dB=63.1 | Freq=574Hz | Dist=2.79m | Confidence=LOW
+[2026-06-20 12:50:31] VOICE / SPEECH | dB=65.2 | Freq=234Hz | Dist=2.19m | Confidence=LOW
+[2026-06-20 12:50:32] VOICE / SPEECH | dB=65.6 | Freq=117Hz | Dist=2.10m | Confidence=LOW
+[2026-06-20 12:50:32] VOICE / SPEECH | dB=65.5 | Freq=387Hz | Dist=2.12m | Confidence=LOW
+[2026-06-20 12:50:32] VOICE / SPEECH | dB=60.9 | Freq=141Hz | Dist=3.61m | Confidence=LOW
+[2026-06-20 12:50:36] VOICE / SPEECH | dB=61.7 | Freq=469Hz | Dist=3.27m | Confidence=LOW
+[2026-06-20 12:50:36] VOICE / SPEECH | dB=66.4 | Freq=270Hz | Dist=1.90m | Confidence=LOW
+[2026-06-20 12:50:36] VOICE / SPEECH | dB=69.2 | Freq=328Hz | Dist=1.38m | Confidence=LOW
+[2026-06-20 12:50:36] VOICE / SPEECH | dB=70.4 | Freq=422Hz | Dist=1.21m | Confidence=MEDIUM
+[2026-06-20 12:50:36] VOICE / SPEECH | dB=70.9 | Freq=387Hz | Dist=1.14m | Confidence=MEDIUM
+[2026-06-20 12:50:37] VOICE / SPEECH | dB=71.1 | Freq=387Hz | Dist=1.11m | Confidence=MEDIUM
+[2026-06-20 12:50:37] VOICE / SPEECH | dB=71.3 | Freq=363Hz | Dist=1.09m | Confidence=MEDIUM
+[2026-06-20 12:50:37] VOICE / SPEECH | dB=70.4 | Freq=188Hz | Dist=1.21m | Confidence=MEDIUM
+[2026-06-20 12:50:37] VOICE / SPEECH | dB=70.3 | Freq=176Hz | Dist=1.22m | Confidence=MEDIUM
+[2026-06-20 12:50:37] VOICE / SPEECH | dB=65.1 | Freq=129Hz | Dist=2.20m | Confidence=LOW
+[2026-06-20 12:50:37] VOICE / SPEECH | dB=60.3 | Freq=129Hz | Dist=3.86m | Confidence=LOW
+[2026-06-20 12:50:39] VOICE / SPEECH | dB=60.8 | Freq=246Hz | Dist=3.65m | Confidence=LOW
+[2026-06-20 12:50:39] VOICE / SPEECH | dB=61.9 | Freq=117Hz | Dist=3.19m | Confidence=LOW
+[2026-06-20 12:50:39] HUMAN ACTIVITY | dB=67.1 | Freq=586Hz | Dist=1.75m | Confidence=LOW
+[2026-06-20 12:50:39] VOICE / SPEECH | dB=65.5 | Freq=234Hz | Dist=2.11m | Confidence=LOW
+[2026-06-20 12:50:39] VOICE / SPEECH | dB=64.4 | Freq=234Hz | Dist=2.39m | Confidence=LOW
+[2026-06-20 12:50:39] VOICE / SPEECH | dB=61.8 | Freq=129Hz | Dist=3.25m | Confidence=LOW
+[2026-06-20 12:50:40] VOICE / SPEECH | dB=60.7 | Freq=129Hz | Dist=3.66m | Confidence=LOW
+[2026-06-20 12:50:41] HUMAN ACTIVITY | dB=65.9 | Freq=609Hz | Dist=2.02m | Confidence=LOW
+[2026-06-20 12:50:41] VOICE / SPEECH | dB=72.2 | Freq=445Hz | Dist=0.97m | Confidence=MEDIUM
+[2026-06-20 12:50:42] VOICE / SPEECH | dB=77.9 | Freq=398Hz | Dist=0.51m | Confidence=MEDIUM
+[2026-06-20 12:50:42] VOICE / SPEECH | dB=76.5 | Freq=375Hz | Dist=0.60m | Confidence=MEDIUM
+[2026-06-20 12:50:42] VOICE / SPEECH | dB=75.2 | Freq=387Hz | Dist=0.69m | Confidence=MEDIUM
+[2026-06-20 12:50:42] VOICE / SPEECH | dB=71.5 | Freq=363Hz | Dist=1.05m | Confidence=MEDIUM
+[2026-06-20 12:50:42] VOICE / SPEECH | dB=67.2 | Freq=129Hz | Dist=1.75m | Confidence=LOW
+[2026-06-20 12:50:42] VOICE / SPEECH | dB=62.7 | Freq=141Hz | Dist=2.92m | Confidence=LOW
+[2026-06-20 12:50:45] VOICE / SPEECH | dB=61.6 | Freq=211Hz | Dist=3.30m | Confidence=LOW
+[2026-06-20 12:50:45] HUMAN ACTIVITY | dB=67.1 | Freq=539Hz | Dist=1.77m | Confidence=LOW
+[2026-06-20 12:50:45] VOICE / SPEECH | dB=73.1 | Freq=422Hz | Dist=0.88m | Confidence=MEDIUM
+[2026-06-20 12:50:45] HUMAN ACTIVITY | dB=79.0 | Freq=586Hz | Dist=0.45m | Confidence=MEDIUM
+[2026-06-20 12:50:45] HUMAN ACTIVITY | dB=80.5 | Freq=562Hz | Dist=0.37m | Confidence=HIGH
+[2026-06-20 12:50:45] VOICE / SPEECH | dB=76.8 | Freq=129Hz | Dist=0.58m | Confidence=MEDIUM
+[2026-06-20 12:50:46] VOICE / SPEECH | dB=70.9 | Freq=129Hz | Dist=1.13m | Confidence=MEDIUM
+[2026-06-20 12:50:46] VOICE / SPEECH | dB=64.8 | Freq=117Hz | Dist=2.30m | Confidence=LOW
+[2026-06-20 12:50:46] CLAP / SHARP SOUND | dB=60.8 | Freq=4746Hz | Dist=3.64m | Confidence=LOW
+[2026-06-20 12:50:46] VOICE / SPEECH | dB=60.6 | Freq=281Hz | Dist=3.72m | Confidence=LOW
+[2026-06-20 12:50:46] VOICE / SPEECH | dB=64.5 | Freq=141Hz | Dist=2.38m | Confidence=LOW
+[2026-06-20 12:50:46] VOICE / SPEECH | dB=68.4 | Freq=375Hz | Dist=1.51m | Confidence=LOW
+[2026-06-20 12:50:47] VOICE / SPEECH | dB=71.4 | Freq=375Hz | Dist=1.07m | Confidence=MEDIUM
+[2026-06-20 12:50:47] VOICE / SPEECH | dB=72.3 | Freq=129Hz | Dist=0.96m | Confidence=MEDIUM
+[2026-06-20 12:50:47] CLAP / SHARP SOUND | dB=69.5 | Freq=2426Hz | Dist=1.34m | Confidence=LOW
+[2026-06-20 12:50:47] VOICE / SPEECH | dB=63.8 | Freq=129Hz | Dist=2.58m | Confidence=LOW
+[2026-06-20 12:50:51] VOICE / SPEECH | dB=62.4 | Freq=375Hz | Dist=3.04m | Confidence=LOW
+[2026-06-20 12:50:51] VOICE / SPEECH | dB=64.6 | Freq=363Hz | Dist=2.34m | Confidence=LOW
+[2026-06-20 12:50:52] VOICE / SPEECH | dB=69.6 | Freq=469Hz | Dist=1.32m | Confidence=LOW
+[2026-06-20 12:50:52] VOICE / SPEECH | dB=68.7 | Freq=176Hz | Dist=1.46m | Confidence=LOW
+[2026-06-20 12:50:52] VOICE / SPEECH | dB=69.4 | Freq=469Hz | Dist=1.35m | Confidence=LOW
+[2026-06-20 12:50:52] VOICE / SPEECH | dB=69.3 | Freq=234Hz | Dist=1.36m | Confidence=LOW
+[2026-06-20 12:50:52] VOICE / SPEECH | dB=71.8 | Freq=316Hz | Dist=1.02m | Confidence=MEDIUM
+[2026-06-20 12:50:52] VOICE / SPEECH | dB=71.5 | Freq=305Hz | Dist=1.06m | Confidence=MEDIUM
+[2026-06-20 12:50:53] HUMAN ACTIVITY | dB=73.5 | Freq=539Hz | Dist=0.84m | Confidence=MEDIUM
+[2026-06-20 12:50:53] HUMAN ACTIVITY | dB=73.4 | Freq=609Hz | Dist=0.85m | Confidence=MEDIUM
+[2026-06-20 12:50:53] VOICE / SPEECH | dB=73.5 | Freq=305Hz | Dist=0.84m | Confidence=MEDIUM
+[2026-06-20 12:50:53] HUMAN ACTIVITY | dB=72.4 | Freq=598Hz | Dist=0.96m | Confidence=MEDIUM
+[2026-06-20 12:50:53] VOICE / SPEECH | dB=69.0 | Freq=141Hz | Dist=1.41m | Confidence=LOW
+[2026-06-20 12:50:53] VOICE / SPEECH | dB=67.9 | Freq=305Hz | Dist=1.61m | Confidence=LOW
+[2026-06-20 12:50:54] HUMAN ACTIVITY | dB=67.9 | Freq=621Hz | Dist=1.61m | Confidence=LOW
+[2026-06-20 12:50:54] HUMAN ACTIVITY | dB=67.5 | Freq=598Hz | Dist=1.68m | Confidence=LOW
+[2026-06-20 12:50:54] VOICE / SPEECH | dB=67.6 | Freq=293Hz | Dist=1.67m | Confidence=LOW
+[2026-06-20 12:50:54] HUMAN ACTIVITY | dB=69.9 | Freq=574Hz | Dist=1.28m | Confidence=LOW
+[2026-06-20 12:50:54] HUMAN ACTIVITY | dB=69.8 | Freq=539Hz | Dist=1.29m | Confidence=LOW
+[2026-06-20 12:50:54] HUMAN ACTIVITY | dB=69.2 | Freq=562Hz | Dist=1.38m | Confidence=LOW
+[2026-06-20 12:50:54] HUMAN ACTIVITY | dB=66.2 | Freq=539Hz | Dist=1.96m | Confidence=LOW
+[2026-06-20 12:50:55] VOICE / SPEECH | dB=64.5 | Freq=188Hz | Dist=2.37m | Confidence=LOW
+[2026-06-20 12:50:55] HUMAN ACTIVITY | dB=65.2 | Freq=609Hz | Dist=2.19m | Confidence=LOW
+[2026-06-20 12:50:55] HUMAN ACTIVITY | dB=65.6 | Freq=516Hz | Dist=2.10m | Confidence=LOW
+[2026-06-20 12:50:55] VOICE / SPEECH | dB=66.9 | Freq=445Hz | Dist=1.79m | Confidence=LOW
+[2026-06-20 12:50:55] HUMAN ACTIVITY | dB=71.4 | Freq=504Hz | Dist=1.08m | Confidence=MEDIUM
+[2026-06-20 12:50:55] VOICE / SPEECH | dB=73.4 | Freq=480Hz | Dist=0.86m | Confidence=MEDIUM
+[2026-06-20 12:50:56] VOICE / SPEECH | dB=72.7 | Freq=363Hz | Dist=0.93m | Confidence=MEDIUM
+[2026-06-20 12:50:56] VOICE / SPEECH | dB=70.8 | Freq=457Hz | Dist=1.15m | Confidence=MEDIUM
+[2026-06-20 12:50:56] VOICE / SPEECH | dB=66.7 | Freq=281Hz | Dist=1.83m | Confidence=LOW
+[2026-06-20 12:50:56] VOICE / SPEECH | dB=63.1 | Freq=281Hz | Dist=2.78m | Confidence=LOW
+[2026-06-20 12:50:58] HUMAN ACTIVITY | dB=64.6 | Freq=773Hz | Dist=2.35m | Confidence=LOW
+[2026-06-20 12:50:58] HUMAN ACTIVITY | dB=63.1 | Freq=551Hz | Dist=2.80m | Confidence=LOW
+[2026-06-20 12:50:58] VOICE / SPEECH | dB=65.1 | Freq=492Hz | Dist=2.22m | Confidence=LOW
+[2026-06-20 12:50:59] HUMAN ACTIVITY | dB=69.3 | Freq=504Hz | Dist=1.37m | Confidence=LOW
+[2026-06-20 12:50:59] VOICE / SPEECH | dB=74.5 | Freq=375Hz | Dist=0.75m | Confidence=MEDIUM
+[2026-06-20 12:50:59] VOICE / SPEECH | dB=73.2 | Freq=469Hz | Dist=0.87m | Confidence=MEDIUM
+[2026-06-20 12:50:59] HUMAN ACTIVITY | dB=75.9 | Freq=961Hz | Dist=0.64m | Confidence=MEDIUM
+[2026-06-20 12:50:59] VOICE / SPEECH | dB=74.9 | Freq=223Hz | Dist=0.72m | Confidence=MEDIUM
+[2026-06-20 12:50:59] VOICE / SPEECH | dB=72.4 | Freq=422Hz | Dist=0.95m | Confidence=MEDIUM
+[2026-06-20 12:51:00] VOICE / SPEECH | dB=70.7 | Freq=199Hz | Dist=1.16m | Confidence=MEDIUM
+[2026-06-20 12:51:00] HUMAN ACTIVITY | dB=71.8 | Freq=551Hz | Dist=1.03m | Confidence=MEDIUM
+[2026-06-20 12:51:00] HUMAN ACTIVITY | dB=70.6 | Freq=609Hz | Dist=1.17m | Confidence=MEDIUM
+[2026-06-20 12:51:00] VOICE / SPEECH | dB=67.7 | Freq=211Hz | Dist=1.65m | Confidence=LOW
+[2026-06-20 12:51:00] VOICE / SPEECH | dB=67.1 | Freq=199Hz | Dist=1.75m | Confidence=LOW
+[2026-06-20 12:51:00] HUMAN ACTIVITY | dB=67.7 | Freq=574Hz | Dist=1.64m | Confidence=LOW
+[2026-06-20 12:51:01] VOICE / SPEECH | dB=66.2 | Freq=387Hz | Dist=1.96m | Confidence=LOW
+[2026-06-20 12:51:01] HUMAN ACTIVITY | dB=65.5 | Freq=551Hz | Dist=2.12m | Confidence=LOW
+[2026-06-20 12:51:01] VOICE / SPEECH | dB=65.5 | Freq=398Hz | Dist=2.11m | Confidence=LOW
+[2026-06-20 12:51:01] VOICE / SPEECH | dB=62.9 | Freq=129Hz | Dist=2.86m | Confidence=LOW
+[2026-06-20 12:51:02] VOICE / SPEECH | dB=60.4 | Freq=457Hz | Dist=3.79m | Confidence=LOW
+[2026-06-20 12:51:02] VOICE / SPEECH | dB=63.5 | Freq=234Hz | Dist=2.66m | Confidence=LOW
+[2026-06-20 12:51:02] VOICE / SPEECH | dB=66.1 | Freq=305Hz | Dist=1.98m | Confidence=LOW
+[2026-06-20 12:51:02] VOICE / SPEECH | dB=62.4 | Freq=352Hz | Dist=3.01m | Confidence=LOW
+[2026-06-20 12:51:03] VOICE / SPEECH | dB=62.0 | Freq=340Hz | Dist=3.16m | Confidence=LOW
+[2026-06-20 12:51:03] VOICE / SPEECH | dB=64.7 | Freq=328Hz | Dist=2.33m | Confidence=LOW
+[2026-06-20 12:51:03] HUMAN ACTIVITY | dB=68.9 | Freq=516Hz | Dist=1.43m | Confidence=LOW
+[2026-06-20 12:51:03] CLAP / SHARP SOUND | dB=72.9 | Freq=2379Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:51:03] CLAP / SHARP SOUND | dB=72.8 | Freq=3645Hz | Dist=0.92m | Confidence=MEDIUM
+[2026-06-20 12:51:04] HUMAN ACTIVITY | dB=70.5 | Freq=609Hz | Dist=1.19m | Confidence=MEDIUM
+[2026-06-20 12:51:04] VOICE / SPEECH | dB=65.5 | Freq=281Hz | Dist=2.11m | Confidence=LOW
+[2026-06-20 12:51:04] VOICE / SPEECH | dB=60.4 | Freq=117Hz | Dist=3.80m | Confidence=LOW
+[2026-06-20 12:51:05] CLAP / SHARP SOUND | dB=61.2 | Freq=4113Hz | Dist=3.47m | Confidence=LOW
+[2026-06-20 12:51:05] VOICE / SPEECH | dB=61.5 | Freq=129Hz | Dist=3.36m | Confidence=LOW
+[2026-06-20 12:51:06] VOICE / SPEECH | dB=62.0 | Freq=141Hz | Dist=3.14m | Confidence=LOW
+[2026-06-20 12:51:07] VOICE / SPEECH | dB=61.6 | Freq=223Hz | Dist=3.32m | Confidence=LOW
+[2026-06-20 12:51:07] VOICE / SPEECH | dB=68.6 | Freq=258Hz | Dist=1.47m | Confidence=LOW
+[2026-06-20 12:51:07] VOICE / SPEECH | dB=74.5 | Freq=188Hz | Dist=0.75m | Confidence=MEDIUM
+[2026-06-20 12:51:07] VOICE / SPEECH | dB=76.8 | Freq=152Hz | Dist=0.58m | Confidence=MEDIUM
+[2026-06-20 12:51:07] VOICE / SPEECH | dB=74.7 | Freq=457Hz | Dist=0.73m | Confidence=MEDIUM
+[2026-06-20 12:51:07] VOICE / SPEECH | dB=73.7 | Freq=316Hz | Dist=0.82m | Confidence=MEDIUM
+[2026-06-20 12:51:08] VOICE / SPEECH | dB=70.5 | Freq=164Hz | Dist=1.18m | Confidence=MEDIUM
+[2026-06-20 12:51:08] VOICE / SPEECH | dB=70.2 | Freq=492Hz | Dist=1.23m | Confidence=MEDIUM
+[2026-06-20 12:51:08] HUMAN ACTIVITY | dB=71.4 | Freq=574Hz | Dist=1.08m | Confidence=MEDIUM
+[2026-06-20 12:51:08] VOICE / SPEECH | dB=71.8 | Freq=469Hz | Dist=1.02m | Confidence=MEDIUM
+[2026-06-20 12:51:08] VOICE / SPEECH | dB=67.8 | Freq=129Hz | Dist=1.63m | Confidence=LOW
+[2026-06-20 12:51:08] VOICE / SPEECH | dB=64.1 | Freq=129Hz | Dist=2.50m | Confidence=LOW
+[2026-06-20 12:51:09] VOICE / SPEECH | dB=60.5 | Freq=141Hz | Dist=3.75m | Confidence=LOW
+[2026-06-20 12:51:11] HUMAN ACTIVITY | dB=63.1 | Freq=1898Hz | Dist=2.80m | Confidence=LOW
+[2026-06-20 12:51:11] HUMAN ACTIVITY | dB=65.1 | Freq=1863Hz | Dist=2.22m | Confidence=LOW
+[2026-06-20 12:51:11] HUMAN ACTIVITY | dB=65.5 | Freq=1512Hz | Dist=2.11m | Confidence=LOW
+[2026-06-20 12:51:13] HUMAN ACTIVITY | dB=60.8 | Freq=1887Hz | Dist=3.65m | Confidence=LOW
+[2026-06-20 12:51:13] VOICE / SPEECH | dB=63.5 | Freq=293Hz | Dist=2.67m | Confidence=LOW
+[2026-06-20 12:51:13] HUMAN ACTIVITY | dB=69.9 | Freq=797Hz | Dist=1.28m | Confidence=LOW
+[2026-06-20 12:51:13] HUMAN ACTIVITY | dB=67.0 | Freq=1301Hz | Dist=1.79m | Confidence=LOW
+[2026-06-20 12:51:13] HUMAN ACTIVITY | dB=62.4 | Freq=1676Hz | Dist=3.03m | Confidence=LOW
+[2026-06-20 12:51:14] CLAP / SHARP SOUND | dB=61.7 | Freq=2684Hz | Dist=3.29m | Confidence=LOW
+[2026-06-20 12:51:14] CLAP / SHARP SOUND | dB=61.1 | Freq=4969Hz | Dist=3.50m | Confidence=LOW
+[2026-06-20 12:51:22] VOICE / SPEECH | dB=60.3 | Freq=246Hz | Dist=3.85m | Confidence=LOW
+[2026-06-20 12:51:24] VOICE / SPEECH | dB=60.3 | Freq=234Hz | Dist=3.83m | Confidence=LOW
+[2026-06-20 12:51:24] VOICE / SPEECH | dB=62.0 | Freq=105Hz | Dist=3.17m | Confidence=LOW
+[2026-06-20 12:51:28] CLAP / SHARP SOUND | dB=61.8 | Freq=3703Hz | Dist=3.22m | Confidence=LOW
+[2026-06-20 12:51:28] CLAP / SHARP SOUND | dB=65.6 | Freq=2133Hz | Dist=2.08m | Confidence=LOW
+[2026-06-20 12:51:28] CLAP / SHARP SOUND | dB=66.0 | Freq=2145Hz | Dist=1.99m | Confidence=LOW
+[2026-06-20 12:51:28] CLAP / SHARP SOUND | dB=65.5 | Freq=4969Hz | Dist=2.10m | Confidence=LOW
+[2026-06-20 12:51:29] VOICE / SPEECH | dB=61.8 | Freq=164Hz | Dist=3.25m | Confidence=LOW
+[2026-06-20 12:52:29] CLAP / SHARP SOUND | dB=62.5 | Freq=4711Hz | Dist=2.99m | Confidence=LOW
+[2026-06-20 12:52:40] HUMAN ACTIVITY | dB=60.3 | Freq=1852Hz | Dist=3.83m | Confidence=LOW
+[2026-06-20 12:52:40] CLAP / SHARP SOUND | dB=64.1 | Freq=2578Hz | Dist=2.48m | Confidence=LOW
+[2026-06-20 12:52:40] CLAP / SHARP SOUND | dB=67.8 | Freq=2508Hz | Dist=1.62m | Confidence=LOW
+[2026-06-20 12:52:40] VOICE / SPEECH | dB=72.3 | Freq=164Hz | Dist=0.97m | Confidence=MEDIUM
+[2026-06-20 12:52:41] VOICE / SPEECH | dB=68.2 | Freq=176Hz | Dist=1.54m | Confidence=LOW
+[2026-06-20 12:52:41] VOICE / SPEECH | dB=65.0 | Freq=211Hz | Dist=2.23m | Confidence=LOW
+[2026-06-20 12:52:41] VOICE / SPEECH | dB=61.0 | Freq=176Hz | Dist=3.54m | Confidence=LOW
+[2026-06-20 12:52:43] VOICE / SPEECH | dB=61.0 | Freq=164Hz | Dist=3.56m | Confidence=LOW
+[2026-06-20 12:52:43] VOICE / SPEECH | dB=64.6 | Freq=293Hz | Dist=2.35m | Confidence=LOW
+[2026-06-20 12:52:43] VOICE / SPEECH | dB=63.6 | Freq=164Hz | Dist=2.64m | Confidence=LOW
+[2026-06-20 12:52:43] VOICE / SPEECH | dB=64.1 | Freq=281Hz | Dist=2.49m | Confidence=LOW
+[2026-06-20 12:52:43] HUMAN ACTIVITY | dB=63.2 | Freq=551Hz | Dist=2.76m | Confidence=LOW
+[2026-06-20 12:52:43] VOICE / SPEECH | dB=60.3 | Freq=434Hz | Dist=3.84m | Confidence=LOW
+[2026-06-20 12:52:43] HUMAN ACTIVITY | dB=60.3 | Freq=539Hz | Dist=3.85m | Confidence=LOW
+[2026-06-20 12:52:44] HUMAN ACTIVITY | dB=61.4 | Freq=609Hz | Dist=3.38m | Confidence=LOW
+[2026-06-20 12:52:44] CLAP / SHARP SOUND | dB=62.5 | Freq=4570Hz | Dist=2.99m | Confidence=LOW
+[2026-06-20 12:52:44] VOICE / SPEECH | dB=61.8 | Freq=281Hz | Dist=3.25m | Confidence=LOW
+[2026-06-20 12:52:44] VOICE / SPEECH | dB=64.5 | Freq=434Hz | Dist=2.37m | Confidence=LOW
+[2026-06-20 12:52:44] VOICE / SPEECH | dB=65.1 | Freq=398Hz | Dist=2.20m | Confidence=LOW
+[2026-06-20 12:52:44] VOICE / SPEECH | dB=65.1 | Freq=246Hz | Dist=2.22m | Confidence=LOW
+[2026-06-20 12:52:45] CLAP / SHARP SOUND | dB=62.5 | Freq=4898Hz | Dist=3.00m | Confidence=LOW
+[2026-06-20 12:52:45] VOICE / SPEECH | dB=61.5 | Freq=293Hz | Dist=3.36m | Confidence=LOW
+[2026-06-20 12:52:51] VOICE / SPEECH | dB=62.4 | Freq=480Hz | Dist=3.01m | Confidence=LOW
+[2026-06-20 12:52:51] VOICE / SPEECH | dB=62.8 | Freq=258Hz | Dist=2.88m | Confidence=LOW
+[2026-06-20 12:52:58] VOICE / SPEECH | dB=61.5 | Freq=293Hz | Dist=3.35m | Confidence=LOW
+[2026-06-20 12:52:58] HUMAN ACTIVITY | dB=66.4 | Freq=551Hz | Dist=1.91m | Confidence=LOW
+[2026-06-20 12:52:58] HUMAN ACTIVITY | dB=67.8 | Freq=539Hz | Dist=1.62m | Confidence=LOW
+[2026-06-20 12:52:58] VOICE / SPEECH | dB=66.9 | Freq=492Hz | Dist=1.80m | Confidence=LOW
+[2026-06-20 12:52:59] HUMAN ACTIVITY | dB=63.9 | Freq=504Hz | Dist=2.53m | Confidence=LOW
+[2026-06-20 12:52:59] VOICE / SPEECH | dB=61.6 | Freq=188Hz | Dist=3.31m | Confidence=LOW
+[2026-06-20 12:53:01] HUMAN ACTIVITY | dB=61.8 | Freq=691Hz | Dist=3.25m | Confidence=LOW
+[2026-06-20 12:53:01] VOICE / SPEECH | dB=61.3 | Freq=176Hz | Dist=3.41m | Confidence=LOW
+[2026-06-20 12:53:01] HUMAN ACTIVITY | dB=62.0 | Freq=539Hz | Dist=3.15m | Confidence=LOW
+[2026-06-20 12:53:01] HUMAN ACTIVITY | dB=65.8 | Freq=680Hz | Dist=2.04m | Confidence=LOW
+[2026-06-20 12:53:01] HUMAN ACTIVITY | dB=69.3 | Freq=527Hz | Dist=1.36m | Confidence=LOW
+[2026-06-20 12:53:02] HUMAN ACTIVITY | dB=69.0 | Freq=645Hz | Dist=1.41m | Confidence=LOW
+[2026-06-20 12:53:02] HUMAN ACTIVITY | dB=65.4 | Freq=1570Hz | Dist=2.13m | Confidence=LOW
+[2026-06-20 12:53:02] VOICE / SPEECH | dB=61.1 | Freq=246Hz | Dist=3.50m | Confidence=LOW
+[2026-06-20 12:53:05] VOICE / SPEECH | dB=63.5 | Freq=492Hz | Dist=2.67m | Confidence=LOW
+[2026-06-20 12:53:06] VOICE / SPEECH | dB=67.6 | Freq=281Hz | Dist=1.65m | Confidence=LOW
+[2026-06-20 12:53:06] VOICE / SPEECH | dB=72.9 | Freq=422Hz | Dist=0.90m | Confidence=MEDIUM
+[2026-06-20 12:53:06] HUMAN ACTIVITY | dB=71.1 | Freq=539Hz | Dist=1.11m | Confidence=MEDIUM
+[2026-06-20 12:53:06] HUMAN ACTIVITY | dB=68.5 | Freq=539Hz | Dist=1.49m | Confidence=LOW
+[2026-06-20 12:53:06] HUMAN ACTIVITY | dB=65.9 | Freq=539Hz | Dist=2.02m | Confidence=LOW
+[2026-06-20 12:53:06] VOICE / SPEECH | dB=62.2 | Freq=129Hz | Dist=3.08m | Confidence=LOW
+[2026-06-20 12:53:07] VOICE / SPEECH | dB=62.9 | Freq=492Hz | Dist=2.84m | Confidence=LOW
+[2026-06-20 12:53:07] HUMAN ACTIVITY | dB=65.8 | Freq=586Hz | Dist=2.05m | Confidence=LOW
+[2026-06-20 12:53:08] VOICE / SPEECH | dB=65.8 | Freq=480Hz | Dist=2.03m | Confidence=LOW
+[2026-06-20 12:53:08] VOICE / SPEECH | dB=61.8 | Freq=258Hz | Dist=3.23m | Confidence=LOW
+[2026-06-20 12:53:12] VOICE / SPEECH | dB=62.1 | Freq=492Hz | Dist=3.11m | Confidence=LOW
+[2026-06-20 12:53:12] HUMAN ACTIVITY | dB=61.3 | Freq=504Hz | Dist=3.44m | Confidence=LOW
+[2026-06-20 12:53:15] VOICE / SPEECH | dB=63.2 | Freq=340Hz | Dist=2.75m | Confidence=LOW
+[2026-06-20 12:53:15] HUMAN ACTIVITY | dB=66.8 | Freq=551Hz | Dist=1.82m | Confidence=LOW
+[2026-06-20 12:53:16] HUMAN ACTIVITY | dB=67.1 | Freq=562Hz | Dist=1.76m | Confidence=LOW
+[2026-06-20 12:53:16] VOICE / SPEECH | dB=66.8 | Freq=246Hz | Dist=1.83m | Confidence=LOW
+[2026-06-20 12:53:16] VOICE / SPEECH | dB=64.9 | Freq=223Hz | Dist=2.27m | Confidence=LOW
+[2026-06-20 12:53:16] VOICE / SPEECH | dB=63.1 | Freq=234Hz | Dist=2.79m | Confidence=LOW
+[2026-06-20 12:53:40] VOICE / SPEECH | dB=60.6 | Freq=246Hz | Dist=3.73m | Confidence=LOW
+[2026-06-20 12:53:40] VOICE / SPEECH | dB=62.4 | Freq=223Hz | Dist=3.04m | Confidence=LOW
+[2026-06-20 12:53:40] HUMAN ACTIVITY | dB=64.2 | Freq=621Hz | Dist=2.45m | Confidence=LOW
+[2026-06-20 12:53:41] HUMAN ACTIVITY | dB=64.0 | Freq=656Hz | Dist=2.52m | Confidence=LOW
+[2026-06-20 12:53:41] VOICE / SPEECH | dB=64.2 | Freq=234Hz | Dist=2.45m | Confidence=LOW
+[2026-06-20 12:53:41] VOICE / SPEECH | dB=65.3 | Freq=234Hz | Dist=2.16m | Confidence=LOW
+[2026-06-20 12:53:41] VOICE / SPEECH | dB=67.1 | Freq=445Hz | Dist=1.76m | Confidence=LOW
+[2026-06-20 12:53:41] VOICE / SPEECH | dB=69.5 | Freq=445Hz | Dist=1.33m | Confidence=LOW
+[2026-06-20 12:53:41] VOICE / SPEECH | dB=71.3 | Freq=340Hz | Dist=1.09m | Confidence=MEDIUM
+[2026-06-20 12:53:42] VOICE / SPEECH | dB=73.0 | Freq=328Hz | Dist=0.89m | Confidence=MEDIUM
+[2026-06-20 12:53:42] VOICE / SPEECH | dB=74.8 | Freq=316Hz | Dist=0.72m | Confidence=MEDIUM
+[2026-06-20 12:53:42] VOICE / SPEECH | dB=74.0 | Freq=211Hz | Dist=0.79m | Confidence=MEDIUM
+[2026-06-20 12:53:42] HUMAN ACTIVITY | dB=73.1 | Freq=598Hz | Dist=0.88m | Confidence=MEDIUM
+[2026-06-20 12:53:42] VOICE / SPEECH | dB=71.2 | Freq=199Hz | Dist=1.10m | Confidence=MEDIUM
+[2026-06-20 12:53:42] CLAP / SHARP SOUND | dB=69.9 | Freq=4406Hz | Dist=1.27m | Confidence=LOW
+[2026-06-20 12:53:43] HUMAN ACTIVITY | dB=69.0 | Freq=527Hz | Dist=1.42m | Confidence=LOW
+[2026-06-20 12:53:43] VOICE / SPEECH | dB=68.5 | Freq=199Hz | Dist=1.50m | Confidence=LOW
+[2026-06-20 12:53:43] HUMAN ACTIVITY | dB=66.9 | Freq=539Hz | Dist=1.80m | Confidence=LOW
+[2026-06-20 12:53:43] VOICE / SPEECH | dB=66.2 | Freq=129Hz | Dist=1.95m | Confidence=LOW
+[2026-06-20 12:53:43] VOICE / SPEECH | dB=64.1 | Freq=129Hz | Dist=2.48m | Confidence=LOW
+[2026-06-20 12:53:43] VOICE / SPEECH | dB=64.6 | Freq=328Hz | Dist=2.34m | Confidence=LOW
+[2026-06-20 12:53:43] HUMAN ACTIVITY | dB=65.7 | Freq=527Hz | Dist=2.06m | Confidence=LOW
+[2026-06-20 12:53:44] VOICE / SPEECH | dB=67.3 | Freq=270Hz | Dist=1.72m | Confidence=LOW
+[2026-06-20 12:53:44] VOICE / SPEECH | dB=67.9 | Freq=340Hz | Dist=1.60m | Confidence=LOW
+[2026-06-20 12:53:44] VOICE / SPEECH | dB=69.9 | Freq=246Hz | Dist=1.27m | Confidence=LOW
+[2026-06-20 12:53:44] VOICE / SPEECH | dB=67.5 | Freq=246Hz | Dist=1.67m | Confidence=LOW
+[2026-06-20 12:53:44] VOICE / SPEECH | dB=64.8 | Freq=129Hz | Dist=2.29m | Confidence=LOW
+[2026-06-20 12:53:44] VOICE / SPEECH | dB=61.2 | Freq=129Hz | Dist=3.47m | Confidence=LOW
+[2026-06-20 12:53:45] VOICE / SPEECH | dB=60.2 | Freq=141Hz | Dist=3.89m | Confidence=LOW
+[2026-06-20 12:53:45] VOICE / SPEECH | dB=60.1 | Freq=363Hz | Dist=3.94m | Confidence=LOW
+[2026-06-20 12:53:45] VOICE / SPEECH | dB=61.1 | Freq=340Hz | Dist=3.50m | Confidence=LOW
+[2026-06-20 12:53:45] VOICE / SPEECH | dB=60.8 | Freq=129Hz | Dist=3.63m | Confidence=LOW
+[2026-06-20 12:53:51] VOICE / SPEECH | dB=63.6 | Freq=387Hz | Dist=2.63m | Confidence=LOW
+[2026-06-20 12:53:51] HUMAN ACTIVITY | dB=67.8 | Freq=598Hz | Dist=1.62m | Confidence=LOW
+[2026-06-20 12:53:51] VOICE / SPEECH | dB=70.6 | Freq=469Hz | Dist=1.17m | Confidence=MEDIUM
+[2026-06-20 12:53:51] HUMAN ACTIVITY | dB=71.5 | Freq=539Hz | Dist=1.06m | Confidence=MEDIUM
+[2026-06-20 12:53:51] VOICE / SPEECH | dB=69.1 | Freq=129Hz | Dist=1.40m | Confidence=LOW
+[2026-06-20 12:53:51] VOICE / SPEECH | dB=68.3 | Freq=223Hz | Dist=1.53m | Confidence=LOW
+[2026-06-20 12:53:51] VOICE / SPEECH | dB=67.1 | Freq=199Hz | Dist=1.77m | Confidence=LOW
+[2026-06-20 12:53:52] VOICE / SPEECH | dB=65.2 | Freq=410Hz | Dist=2.18m | Confidence=LOW
+[2026-06-20 12:53:52] CLAP / SHARP SOUND | dB=63.5 | Freq=5332Hz | Dist=2.67m | Confidence=LOW
+[2026-06-20 12:53:52] VOICE / SPEECH | dB=63.6 | Freq=129Hz | Dist=2.62m | Confidence=LOW
+[2026-06-20 12:53:52] CLAP / SHARP SOUND | dB=63.8 | Freq=4406Hz | Dist=2.58m | Confidence=LOW
+[2026-06-20 12:53:52] CLAP / SHARP SOUND | dB=64.5 | Freq=2180Hz | Dist=2.37m | Confidence=LOW
+[2026-06-20 12:53:52] VOICE / SPEECH | dB=60.7 | Freq=129Hz | Dist=3.66m | Confidence=LOW

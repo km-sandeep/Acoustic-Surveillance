@@ -1,0 +1,72 @@
+import numpy as np
+import sounddevice as sd
+from scipy.fft import rfft, rfftfreq
+
+FS = 48000
+CHUNK = 8192
+
+MIN_DB = 55
+
+def estimate_db(x):
+    rms = np.sqrt(np.mean(x**2))
+    return 20*np.log10(rms + 1e-10) + 100
+
+print("DRR Acoustic Proximity Estimator Started")
+
+while True:
+
+    audio = sd.rec(
+        CHUNK,
+        samplerate=FS,
+        channels=1,
+        dtype="float32"
+    )
+
+    sd.wait()
+
+    signal = audio.flatten()
+
+    db = estimate_db(signal)
+
+    if db < MIN_DB:
+        continue
+
+    # Remove DC
+    signal = signal - np.mean(signal)
+
+    # FFT
+    fft_mag = np.abs(rfft(signal))
+    freqs = rfftfreq(len(signal), 1/FS)
+
+    fft_mag[0] = 0
+
+    peak_freq = freqs[np.argmax(fft_mag)]
+
+    # Approximate direct energy
+    first_10_percent = signal[:len(signal)//10]
+    direct_energy = np.sum(first_10_percent**2)
+
+    # Approximate reverberant energy
+    last_50_percent = signal[len(signal)//2:]
+    reverb_energy = np.sum(last_50_percent**2)
+
+    drr = 10*np.log10(
+        (direct_energy + 1e-10) /
+        (reverb_energy + 1e-10)
+    )
+
+    if drr > 8:
+        proximity = "VERY CLOSE (<1m)"
+    elif drr > 4:
+        proximity = "CLOSE (1-2m)"
+    elif drr > 0:
+        proximity = "MEDIUM (2-4m)"
+    else:
+        proximity = "FAR (>4m)"
+
+    print(
+        f"dB={db:.1f} | "
+        f"Freq={peak_freq:.0f}Hz | "
+        f"DRR={drr:.1f} dB | "
+        f"{proximity}"
+    )
